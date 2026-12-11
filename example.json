@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "checked_at": "2026-01-01T00:04:00Z",
+      "universe_id": 10778033190,
+      "playing": 125
+    },
+    {
+      "checked_at": "2026-01-01T00:00:00Z",
+      "universe_id": 10778033190,
+      "playing": 100
+    },
+    {
+      "checked_at": "2026-01-01T00:00:00Z",
+      "universe_id": 10778033190,
+      "playing": 100
+    }
+  ]
+}
